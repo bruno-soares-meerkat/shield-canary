@@ -1,0 +1,9 @@
+{
+  "name": "shield-canary",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Meerkat Shield daily proof: depends ON PURPOSE on next@15.2.2 (CVE-2025-29927, CISA KEV). Never install or deploy.",
+  "dependencies": {
+    "next": "15.2.2"
+  }
+}
